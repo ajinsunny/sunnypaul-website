@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Independent avionics and aircraft engineering consultant in Kochi, Kerala. 43 years across naval and commercial aviation. Book a consultation.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <title>Sunny Paul | Avionics &amp; Aircraft Engineering Consultant, Kochi</title>
 <link rel="canonical" href="https://sunnypaul-aviation.pages.dev/">
 <meta name="theme-color" content="#14243d">
@@ -61,9 +62,9 @@
 }
 </script>
 <style>
-:root{--bg:#fbfaf7;--alt:#f3f1ec;--surface:#fff;--text:#1a2230;--muted:#5d6675;--line:#e3e0d8;--navy:#14243d;--brass:#a8844a;--on-navy:#fff;--hdr:rgba(251,250,247,.88);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e131b;--alt:#131a24;--surface:#161e29;--text:#e9ecf1;--muted:#9ba5b4;--line:#242e3b;--navy:#1c3354;--brass:#c9a56a;--hdr:rgba(14,19,27,.88);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0e131b;--alt:#131a24;--surface:#161e29;--text:#e9ecf1;--muted:#9ba5b4;--line:#242e3b;--navy:#1c3354;--brass:#c9a56a;--hdr:rgba(14,19,27,.88);color-scheme:dark}
+:root{--brass-text:#86662f;--bg:#fbfaf7;--alt:#f3f1ec;--surface:#fff;--text:#1a2230;--muted:#5d6675;--line:#e3e0d8;--navy:#14243d;--brass:#a8844a;--on-navy:#fff;--hdr:rgba(251,250,247,.88);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e131b;--alt:#131a24;--surface:#161e29;--text:#e9ecf1;--muted:#9ba5b4;--line:#242e3b;--navy:#1c3354;--brass:#c9a56a;--brass-text:#c9a56a;--hdr:rgba(14,19,27,.88);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e131b;--alt:#131a24;--surface:#161e29;--text:#e9ecf1;--muted:#9ba5b4;--line:#242e3b;--navy:#1c3354;--brass:#c9a56a;--brass-text:#c9a56a;--hdr:rgba(14,19,27,.88);color-scheme:dark}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -73,7 +74,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--hdr);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav{display:flex;justify-content:space-between;align-items:center;height:68px}
 .brand{font-size:21px;color:var(--text);text-decoration:none;letter-spacing:-.01em}
-.brand small{display:block;font:11px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-top:4px}
+.brand small{display:block;font:11px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-text);margin-top:4px}
 .links{display:flex;align-items:center;gap:30px}
 .links a{color:var(--muted);text-decoration:none;font-size:15px}
 .links a:hover{color:var(--text)}
@@ -86,10 +87,10 @@ nav{display:flex;justify-content:space-between;align-items:center;height:68px}
 .btn.line:hover{background:var(--text);color:var(--bg)}
 .hero{padding:96px 0 88px;position:relative;overflow:hidden}.hero .wrap{position:relative;z-index:1}
 .hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
-.kicker{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:600;display:flex;align-items:center;gap:14px}
+.kicker{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-text);font-weight:600;display:flex;align-items:center;gap:14px}
 .kicker::before{content:"";width:36px;height:1px;background:var(--brass)}
 h1{font-size:clamp(38px,5.6vw,62px);line-height:1.08;letter-spacing:-.02em;margin:22px 0 22px;font-weight:500}
-h1 i{color:var(--brass)}
+h1 i{color:var(--brass-text)}
 .lead{font-size:19px;color:var(--muted);max-width:520px;margin:0 0 36px}
 .panel{background:var(--navy);color:#fff;padding:40px 36px;position:relative;overflow:hidden}
 .panel svg{position:absolute;right:-60px;bottom:-60px;width:320px;opacity:.14}
@@ -103,13 +104,14 @@ h1 i{color:var(--brass)}
 .nums div{padding:34px 12px;border-right:1px solid var(--line)}
 .nums div:last-child{border:0}
 .nums b{display:block;font-size:40px;line-height:1.1;font-weight:500;color:var(--text)}
-.nums span{font-size:14px;color:var(--muted)}
+.nums span{display:block;font-size:14px;line-height:1.4;color:var(--muted)}
+.cta .kicker{color:var(--brass)}
 section{padding:96px 0}
 .head{max-width:560px;margin-bottom:48px}
 h2{font-size:clamp(30px,4.2vw,44px);line-height:1.15;letter-spacing:-.015em;margin:16px 0 0;font-weight:500}
 .svc{border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:70px 1fr 1.4fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.row .n{color:var(--brass);font-size:15px;letter-spacing:.1em}
+.row .n{color:var(--brass-text);font-size:15px;letter-spacing:.1em}
 .row h3{margin:0;font-size:24px;font-weight:500}
 .row p{margin:0;color:var(--muted)}
 .alt{background:var(--alt);border-block:1px solid var(--line)}
@@ -121,11 +123,11 @@ h2{font-size:clamp(30px,4.2vw,44px);line-height:1.15;letter-spacing:-.015em;marg
 .lic span{color:var(--muted);text-align:right}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
 .card{background:var(--surface);border:1px solid var(--line);padding:32px;border-top:3px solid var(--brass)}
-.card small{color:var(--brass);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+.card small{color:var(--brass-text);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
 .card h3{margin:10px 0 10px;font-size:22px;font-weight:500}
 .card p{margin:0;color:var(--muted);font-size:16px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
-.steps b{font-size:46px;color:var(--brass);font-weight:400;line-height:1}
+.steps b{font-size:46px;color:var(--brass-text);font-weight:400;line-height:1}
 .steps h3{margin:14px 0 6px;font-size:21px;font-weight:500}
 .steps p{margin:0;color:var(--muted);font-size:16px}
 .cta{background:var(--navy);color:#fff;text-align:center;padding:96px 0}
@@ -134,14 +136,14 @@ h2{font-size:clamp(30px,4.2vw,44px);line-height:1.15;letter-spacing:-.015em;marg
 .cta .btn{background:var(--brass);border-color:var(--brass);color:#14100a}
 .cta .btn:hover{background:transparent;color:#fff}
 .contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
-.contact a{display:flex;align-items:center;gap:14px;padding:12px 22px;border:1px solid rgba(255,255,255,.24);color:#fff;text-decoration:none;text-align:left;font-size:15.5px;line-height:1.35;transition:border-color .2s,background .2s}
+.contact a{display:flex;align-items:center;gap:14px;padding:12px 22px 12px 14px;border:1px solid rgba(255,255,255,.34);color:#fff;text-decoration:none;text-align:left;font-size:15.5px;line-height:1.35;transition:border-color .2s,background .2s}
 .contact a:hover{border-color:var(--brass);background:rgba(255,255,255,.04)}
-.contact svg{width:22px;height:22px;flex:none;color:var(--brass)}
+.contact i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);flex:none;color:var(--brass)}.contact svg{width:20px;height:20px}.contact .wa{color:#25d366}
 .contact small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#b6c3d8}
 .cta p.or{margin:36px auto 0;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
 footer{padding:32px 0 40px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-@media(max-width:820px){.hero .wrap,.two{grid-template-columns:1fr;gap:40px}.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.links a:not(.btn){display:none}.hero{padding:56px 0}section{padding:64px 0}.nums div{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:820px){.hero .wrap,.two{grid-template-columns:1fr;gap:40px}.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.links a:not(.btn){display:none}.hero{padding:56px 0}section{padding:64px 0}.nums{grid-template-columns:1fr 1fr}.nums div{padding:26px 10px;border-right:0;border-bottom:1px solid var(--line)}.nums div:nth-child(odd){border-right:1px solid var(--line)}.nums div:nth-last-child(-n+2){border-bottom:0}.nums b{font-size:34px}}
 .frame{margin:0 22px 22px 0;position:relative}
 .frame::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--brass);z-index:0}
 .frame img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:1px solid var(--line)}
@@ -150,20 +152,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .frame.wide{margin-top:36px}
 .bpgrid{position:absolute;inset:0;width:100%;height:100%;color:var(--muted);opacity:.34;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 80% 100% at 30% 50%,#000 20%,transparent 85%);mask-image:radial-gradient(ellipse 80% 100% at 30% 50%,#000 20%,transparent 85%)}
 @media(max-width:820px){.bpgrid{opacity:.22}}
-@media(max-width:520px){.links .btn{padding:9px 16px}.actions .btn{flex:1 1 100%}.contact a{flex:1 1 100%}}
+@media(max-width:520px){.lic div{flex-direction:column;gap:2px}.lic span{text-align:left}.links .btn{padding:9px 16px}.actions .btn{flex:1 1 100%}.contact a{flex:1 1 100%}}
 .sheet{margin:0;background:#0d2645;border:1px solid #1f4170;box-shadow:0 24px 60px rgba(8,22,46,.28);color:#d6e6fb;width:100%;max-width:560px;justify-self:end}
 .sheet svg{display:block;width:100%;height:auto}
 .sheet text{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.12em;fill:currentColor;stroke:none}
 .sheet .lb{font-size:9px;opacity:.7}.sheet .vl{font-size:11px;letter-spacing:.06em}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
-.chips span{font-size:13.5px;color:var(--muted);border:1px solid var(--line);padding:6px 14px;background:var(--surface)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chips span{font-size:12.5px;color:var(--muted);border:1px solid var(--line);padding:4px 10px;background:var(--surface)}
 .about{align-items:center}.about .frame{max-width:440px;width:100%}
 .brand{display:flex;align-items:center;gap:12px}.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--brass);flex:none;background:var(--alt)}
+
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn:not(.line){background:var(--brass);border-color:var(--brass);color:#14100a}:root:not([data-theme="light"]) .btn:not(.line):hover{background:transparent;color:var(--text)}}
+:root[data-theme="dark"] .btn:not(.line){background:var(--brass);border-color:var(--brass);color:#14100a}:root[data-theme="dark"] .btn:not(.line):hover{background:transparent;color:var(--text)}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--navy);color:#fff;padding:10px 16px;text-decoration:none}.skip:focus{top:12px}
+footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--text)}footer .fl{display:flex;gap:20px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav><a class="brand serif" href="#top"><img class="avatar" src="images/sunny-paul-avatar.jpg" alt="Sunny Paul" width="44" height="44"><span>Sunny Paul<small>Aviation Consulting</small></span></a><div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#credentials">Credentials</a><a href="#experience">Experience</a><a class="btn" href="https://calendar.app.google/YzqTdCbX6toV9YUaA" target="_blank" rel="noopener">Book now</a></div></nav></div></header>
-
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav><a class="brand serif" href="#top"><img class="avatar" src="images/sunny-paul-avatar.jpg" alt="Sunny Paul" width="44" height="44"><span>Sunny Paul<small>Aviation Consulting</small></span></a><div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#credentials">Credentials</a><a href="#experience">Experience</a><a href="#book">Contact</a><a class="btn" href="https://calendar.app.google/YzqTdCbX6toV9YUaA" target="_blank" rel="noopener">Book now</a></div></nav></div></header>
+<main id="main">
 <div class="hero" id="top"><svg class="bpgrid" aria-hidden="true"><defs><pattern id="gm" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="currentColor" stroke-width=".35" stroke-opacity=".55"/></pattern><pattern id="gM" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="currentColor" stroke-width=".8" stroke-opacity=".7"/><path d="M0 0H7M0 0V7M120 0H113M120 0V7M0 120H7M0 120V113M120 120H113M120 120V113" fill="none" stroke="currentColor" stroke-width="1.6"/></pattern></defs><rect width="100%" height="100%" fill="url(#gm)"/><rect width="100%" height="100%" fill="url(#gM)"/></svg><div class="wrap">
 <div>
 <div class="kicker">Kochi, Kerala · Licensed Aircraft Engineer</div>
@@ -199,7 +207,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <g fill="none" stroke="#d6e6fb" stroke-width="1.7"><rect x="375" y="586" width="10" height="106"/><path d="M375 668H385" stroke-width="1.1"/><path d="M380 14V742" stroke-width="1" stroke-dasharray="14 5 2 5"/><circle cx="520" cy="312" r="54" stroke-width="1" stroke-dasharray="4 4"/><path d="M558 274L600 226H700" stroke-width="1"/><path d="M366 120L300 92H214" stroke-width="1"/><path d="M320 450H440M320 438V462M440 438V462" stroke-width="1"/><path d="M58 744V760M702 744V760M58 752H702M58 752l8-4M58 752l8 4M702 752l-8-4M702 752l-8 4" stroke-width="1"/><path d="M728 36H744M728 706H744M736 36V706M736 36l-4 8M736 36l4 8M736 706l-4-8M736 706l4-8" stroke-width="1"/></g>
 <text x="700" y="216" text-anchor="end">DETAIL B · ENGINE NACELLE</text><text x="214" y="84" text-anchor="end">AVIONICS BAY · FWD</text><text x="312" y="456" text-anchor="end">SEC A-A</text><text x="380" y="780" text-anchor="middle">SPAN</text><text x="760" y="371" transform="rotate(90 760 371)" text-anchor="middle">LENGTH</text></g>
 <g fill="none" stroke="#d6e6fb" stroke-width="1.2"><rect x="412" y="806" width="376" height="62"/><path d="M412 837H788M600 806V868"/></g>
-<text class="lb" x="422" y="818">SUBJECT</text><text class="vl" x="422" y="831">GENERIC TWIN-ENGINE AIRLINER</text><text class="lb" x="610" y="818">SCALE</text><text class="vl" x="610" y="831">NOT TO SCALE</text><text class="lb" x="422" y="849">CONSULTANT</text><text class="vl" x="422" y="862">SUNNY PAUL</text><text class="lb" x="610" y="849">SHEET</text><text class="vl" x="610" y="862">01 / 01</text></svg></figure>
+<text class="lb" x="422" y="818">SUBJECT</text><text class="vl" x="422" y="831">TWIN-ENGINE AIRLINER</text><text class="lb" x="610" y="818">SCALE</text><text class="vl" x="610" y="831">NOT TO SCALE</text><text class="lb" x="422" y="849">CONSULTANT</text><text class="vl" x="422" y="862">SUNNY PAUL</text><text class="lb" x="610" y="849">SHEET</text><text class="vl" x="610" y="862">01 / 01</text></svg></figure>
 </div></div>
 
 <div class="band"><div class="wrap nums serif">
@@ -210,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </div></div>
 
 <section id="services"><div class="wrap">
-<div class="head"><div class="kicker">Our services</div><h2 class="serif">Practical guidance from the hangar floor.</h2></div>
+<div class="head"><div class="kicker">Services</div><h2 class="serif">Practical guidance from the hangar floor.</h2></div>
 <div class="svc">
 <div class="row"><span class="n serif">01</span><h3 class="serif">Avionics troubleshooting</h3><p>Fault finding, repair guidance and sound workshop practice for avionics systems.</p></div>
 <div class="row"><span class="n serif">02</span><h3 class="serif">Modification &amp; fabrication</h3><p>Support for implementing modifications and designing and building custom tooling and equipment.</p></div>
@@ -263,11 +271,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <p class="or">Or reach me directly</p>
 <!-- PLACEHOLDER contact details: replace the email address, the WhatsApp number (digits only, with country code, in the wa.me link) and the phone number below. -->
 <div class="contact">
-<a href="mailto:your-email@example.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span><small>Email</small>your-email@example.com</span></a>
-<a href="https://wa.me/910000000000?text=Hello%20Sunny%2C%20I%27d%20like%20to%20ask%20about%20a%20consultation." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span><small>WhatsApp</small>+91 XXXXX XXXXX</span></a>
-<a href="tel:+910000000000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.4-2.1 1.3a11 11 0 0 0 5.1 5.1l1.3-2.1 4.4 1.6V17a2 2 0 0 1-2 2A15.5 15.5 0 0 1 3 5.5a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg><span><small>Phone</small>+91 XXXXX XXXXX</span></a>
+<a href="mailto:your-email@example.com"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></i><span><small>Email</small>your-email@example.com</span></a>
+<a href="https://wa.me/910000000000?text=Hello%20Sunny%2C%20I%27d%20like%20to%20ask%20about%20a%20consultation." target="_blank" rel="noopener"><i class="wa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></i><span><small>WhatsApp</small>+91 XXXXX XXXXX</span></a>
+<a href="tel:+910000000000"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.4-2.1 1.3a11 11 0 0 0 5.1 5.1l1.3-2.1 4.4 1.6V17a2 2 0 0 1-2 2A15.5 15.5 0 0 1 3 5.5a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg></i><span><small>Phone</small>+91 XXXXX XXXXX</span></a>
 </div>
 </div></div>
-<footer><div class="wrap"><span>© Sunny Paul</span><span>Kochi, Kerala, India</span></div></footer>
+</main>
+<!-- PLACEHOLDER: footer Email and WhatsApp links use the same placeholder details as the contact section. -->
+<footer><div class="wrap"><span>© 2026 Sunny Paul · Kochi, Kerala, India</span><span class="fl"><a href="mailto:your-email@example.com">Email</a><a href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a><a href="#top">Back to top</a></span></div></footer>
 </body>
 </html>
